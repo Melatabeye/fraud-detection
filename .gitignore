@@ -6,3 +6,4 @@ __pycache__/
 # datasets (too large for GitHub)
 data/raw/
 data/processed/
+*.pkl
